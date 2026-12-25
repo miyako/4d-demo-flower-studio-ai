@@ -1,0 +1,10 @@
+{
+	"gate": "acceptance",
+	"pass": true,
+	"notes": [
+		"12 arrangements: rose need=36, eucalyptus need=24, rose gap=-6",
+		"10 arrangements: rose need=30, eucalyptus need=20, shortage lines=0"
+	],
+	"recordedAt": "2026/12/25 15:53:04",
+	"elapsedAcceptance": true
+}

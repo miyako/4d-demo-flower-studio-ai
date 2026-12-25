@@ -1,0 +1,52 @@
+0.983 0.417  Stemwise - Event Recipe Board
+0.925 0.061  STEMWISE
+0.920 0.413  ORDER / RECIPE / PREP
+0.919 0.908  Tutorial
+0.902 0.062  EVENT RECIPE BOARD
+0.825 0.041  CONFIRMED ORDER • DUE IN 3 DAYS
+0.824 0.545  LIVE STEM LEDGE
+0.805 0.634  GUIDED TOUR • 1 / 4
+0.790 0.041  Aurora Gala
+0.773 0.571  INGREDIE
+0.772 0.632  Meet the event order
+0.747 0.041  The Conservatory • Northlight Foundation
+0.737 0.547  Garden Rose
+0.727 0.634  Aurora Gala needs 12 Coral Aurora arrangements. Each vase on
+0.708 0.634  the canvas is one arrangement, filled with the recipe's exact
+0.706 0.254  Short 6
+0.706 0.160  72 stems
+0.704 0.049  12 arrangements
+0.696 0.547  Silver Eucalyptu
+0.688 0.634  stems.
+0.664 0.041  EACH VASE = ONE ARRANGEMENT • STOCK SHAPES THE ALERT
+0.658 0.546  Spray Rose
+0.597 0.545  109 stems on har
+0.563 0.545  Need = stems eac
+0.550 0.545  hand.
+0.519 0.545  SAMPLE INVENTOR
+0.507 0.651  Back
+0.505 0.853  Next →
+0.505 0.722  Skip tour
+0.423 0.544  ADJUST THE ORDER
+0.391 0.853  Changes save immediately.
+0.387 0.544  Arrangements
+0.345 0.603  12
+0.336 0.722  Apply quantity
+0.335 0.664  +
+0.325 0.036  RECIPE SHELF
+0.324 0.126  one catalogue, three reusable stem recipes
+0.296 0.545  Due 2026/12/28 • Confirmed
+0.296 0.882  allowed range 1 - 99
+0.280 0.344  O Meadow Fizz • 7
+0.280 0.195  • Ivory Orchard • 7
+0.279 0.044  • Coral Aurora • 6
+0.199 0.038  PREP CHECKLIST
+0.198 0.449  1 of 5 ready
+0.198 0.545  EVENT NOTE
+0.171 0.545  Client approved the coral palette. Arrange at table height for the Conservatory foyer.
+0.167 0.057  Confirm recipe and guest count
+0.143 0.061  Check rose stock against demand
+0.117 0.061  Resolve any stem shortfall
+0.092 0.062  Condition stems and hydrate
+0.080 0.545  NEED = STEMS EACH × ARRANGEMENTS / FLAG WHEN NEED > ON-HAND
+0.064 0.061  Assemble, pack and label arrangements

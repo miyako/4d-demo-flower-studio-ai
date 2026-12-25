@@ -1,0 +1,62 @@
+0.983 0.417  Stemwise - Event Recipe Board
+0.925 0.061  STEMWISE
+0.920 0.413  ORDER / RECIPE / PREP
+0.919 0.908  Tutorial
+0.902 0.062  EVENT RECIPE BOARD
+0.825 0.041  CONFIRMED ORDER • DUE IN 3 DAYS
+0.825 0.892  All clear
+0.824 0.545  LIVE STEM LEDGER
+0.790 0.041  Aurora Gala
+0.773 0.571  INGREDIENT
+0.773 0.887  STATUS
+0.773 0.677  RECIPE EACH
+0.772 0.820  STOCK
+0.772 0.772  NEED
+0.747 0.041  The Conservatory • Northlight Foundation
+0.737 0.933  OK
+0.736 0.660  3 / arrangement
+0.736 0.547  Garden Rose
+0.735 0.778  30
+0.735 0.830  30
+0.706 0.160  60 stems
+0.705 0.254  Stock ready
+0.704 0.049  10 arrangements
+0.697 0.830  55
+0.697 0.932  OK
+0.696 0.778  20
+0.696 0.658  2 / arrangement
+0.696 0.547  Silver Eucalyptus
+0.664 0.041  EACH VASE = ONE ARRANGEMENT • STOCK SHAPES THE ALERT
+0.659 0.933  OK
+0.658 0.778  10
+0.658 0.830  24
+0.658 0.546  Spray Rose
+0.658 0.658  1 / arrangement
+0.597 0.878  10 x 6 stems = 60
+0.597 0.545  109 stems on hand for 60 needed
+0.563 0.545  Need = stems each x arrangements. A row is flagged when the order needs more than the sample stock on
+0.550 0.545  hand.
+0.518 0.545  SAMPLE INVENTORY • Garden Rose 30 Silver Eucalyptus 55 Spray Rose 24
+0.421 0.544  ADJUST THE ORDER
+0.391 0.853  Changes save immediately.
+0.387 0.545  Arrangements
+0.346 0.602  10
+0.336 0.722  Apply quantity
+0.334 0.664  +
+0.325 0.036  RECIPE SHELF
+0.324 0.126  one catalogue, three reusable stem recipes
+0.296 0.882  allowed range 1 - 99
+0.295 0.545  Due 2026/12/28 • Confirmed
+0.280 0.344  O Meadow Fizz • 7
+0.280 0.195  • Ivory Orchard • 7
+0.279 0.044  • Coral Aurora • 6
+0.199 0.038  PREP CHECKLIST
+0.198 0.545  EVENT NOTE
+0.197 0.448  3 of 5 ready
+0.171 0.545  Client approved the coral palette. Arrange at table height for the Conservatory foyer.
+0.167 0.061  Confirm recipe and guest count
+0.143 0.058  Check rose stock against demand
+0.116 0.060  Resolve any stem shortfall
+0.092 0.061  Condition stems and hydrate
+0.080 0.545  NEED = STEMS EACH × ARRANGEMENTS / FLAG WHEN NEED > ON-HAND
+0.064 0.061  Assemble, pack and label arrangements

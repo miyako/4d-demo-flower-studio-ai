@@ -1,0 +1,11 @@
+{
+	"gate": "feature-coverage",
+	"pass": true,
+	"notes": [
+		"Order guards: zero accepted=False, 100 accepted=False, quantity still=12",
+		"Ivory Orchard at 12: rose=48, eucalyptus=12, rose gap=-18",
+		"Checklist after tick=2 of 5 ready",
+		"Tour state=skipped, visible=False"
+	],
+	"recordedAt": "2026/12/25 15:53:08"
+}

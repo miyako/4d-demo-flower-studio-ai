@@ -1,0 +1,44 @@
+tool4d-lsp-stdio: using configured tool4d at /Applications/4D 21.3 LTS (100719)/tool4d.app/Contents/MacOS/tool4d
+tool4d-lsp-stdio: listening for tool4d on 127.0.0.1:50277
+tool4d-lsp-stdio: executing /Applications/4D 21.3 LTS (100719)/tool4d.app/Contents/MacOS/tool4d "--project=/Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/flower-studio/Project/Stemwise.4DProject" "--lsp=50277" "--skip-onstartup" "--dataless"
+tool4d-lsp-stdio: tool4d connected from 127.0.0.1:50282
+tool4d-lsp-stdio: check-syntax: auto-selected anchor file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/flower-studio/Project/Sources/DatabaseMethods/onStartup.4dm
+tool4d-lsp-stdio: check-syntax: didOpen file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/flower-studio/Project/Sources/DatabaseMethods/onStartup.4dm
+tool4d-lsp-stdio: check-syntax: requesting experimental/checkSyntax anchored at file:///Users/miyako/Documents/GitHub/4d-brief-challenges/2026-12-25/apps/flower-studio/Project/Sources/DatabaseMethods/onStartup.4dm
+tool4d-lsp-stdio: validate: received response id=2
+tool4d-lsp-stdio: check-syntax: workspace report covers 34 file(s) (1 explicitly opened)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_ApplyTutorial.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/APP_Startup.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_TutorialHide.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_ActivateRecipe.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/TEST_ReopenVerify.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/UI_Sync.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_EnsureSeed.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/TEST_FeatureCoverage.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/UI_ChooseRecipe.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/TEST_CompileProject.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_TutorialBegin.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_TutorialMove.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_DrawCanvas.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_UpdateOrder.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/TEST_PrepareClearedDemo.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_GetMeta.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_LoadBoard.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/TEST_Acceptance.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_SetStep.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/UI_ApplyQty.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Methods/STEM_SetMeta.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/DatabaseMethods/onStartup.4dm (previously opened: true)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/method.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/tutorialSkip.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/tutorialBack.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/qtyPlus.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/qtyApply.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/check.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/recipe3.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/recipe2.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/recipe1.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/tutorialBtn.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/tutorialNext.4dm (previously opened: false)
+tool4d-lsp-stdio: check-syntax: got 0 diagnostic(s) for Sources/Forms/Studio/ObjectMethods/qtyMinus.4dm (previously opened: false)
+tool4d-lsp-stdio: terminating tool4d

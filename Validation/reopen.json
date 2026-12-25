@@ -1,0 +1,10 @@
+{
+	"gate": "reopen-persistence",
+	"pass": true,
+	"notes": [
+		"Reopened order quantity=10, rose need=30, eucalyptus need=20, shortage lines=0",
+		"Record counts after reseed: occasions=1, recipes=3, orders=1, stem lines=9"
+	],
+	"recordedAt": "2026/12/25 15:53:06",
+	"elapsedAcceptance": false
+}

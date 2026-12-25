@@ -1,0 +1,3 @@
+Project/Sources/catalog.4DCatalog:2: I/O warning : failed to load "http://www.4d.com/dtd/2007/base.dtd": No such file or directory
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+                                                             ^

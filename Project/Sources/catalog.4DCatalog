@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="Stemwise" uuid="B0000000000000000000000000000001" collation_locale="en-gb">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="Occasions" uuid="A0010000000000000000000000000000" id="1">
+		<field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="occasionName" uuid="F0010002000000000000000000000000" type="10" limiting_length="120" id="2"/>
+		<field name="venueName" uuid="F0010003000000000000000000000000" type="10" limiting_length="120" id="3"/>
+		<field name="occasionDate" uuid="F0010004000000000000000000000000" type="8" id="4"/>
+		<field name="clientName" uuid="F0010005000000000000000000000000" type="10" limiting_length="120" id="5"/>
+		<field name="statusLabel" uuid="F0010006000000000000000000000000" type="10" limiting_length="40" id="6"/>
+		<field name="occasionNote" uuid="F0010007000000000000000000000000" type="14" id="7"/>
+		<primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+	</table>
+	<table name="FlowerRecipes" uuid="A0020000000000000000000000000000" id="2">
+		<field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="recipeName" uuid="F0020002000000000000000000000000" type="10" limiting_length="120" id="2"/>
+		<field name="recipeSubtitle" uuid="F0020003000000000000000000000000" type="10" limiting_length="160" id="3"/>
+		<field name="storyNote" uuid="F0020004000000000000000000000000" type="14" id="4"/>
+		<field name="bloomColor" uuid="F0020005000000000000000000000000" type="10" limiting_length="16" id="5"/>
+		<field name="leafColor" uuid="F0020006000000000000000000000000" type="10" limiting_length="16" id="6"/>
+		<field name="accentColor" uuid="F0020007000000000000000000000000" type="10" limiting_length="16" id="7"/>
+		<field name="recipeOrder" uuid="F0020008000000000000000000000000" type="4" id="8"/>
+		<primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+	</table>
+	<table name="StockItems" uuid="A0030000000000000000000000000000" id="3">
+		<field name="ID" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="itemName" uuid="F0030002000000000000000000000000" type="10" limiting_length="100" id="2"/>
+		<field name="itemCategory" uuid="F0030003000000000000000000000000" type="10" limiting_length="40" id="3"/>
+		<field name="unitLabel" uuid="F0030004000000000000000000000000" type="10" limiting_length="20" id="4"/>
+		<field name="onHandQty" uuid="F0030005000000000000000000000000" type="4" id="5"/>
+		<field name="parLevel" uuid="F0030006000000000000000000000000" type="4" id="6"/>
+		<field name="colorHex" uuid="F0030007000000000000000000000000" type="10" limiting_length="16" id="7"/>
+		<primary_key field_name="ID" field_uuid="F0030001000000000000000000000000"/>
+	</table>
+	<table name="StemLines" uuid="A0040000000000000000000000000000" id="4">
+		<field name="ID" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="recipeID" uuid="F0040002000000000000000000000000" type="4" id="2"/>
+		<field name="stockItemID" uuid="F0040003000000000000000000000000" type="4" id="3"/>
+		<field name="stemsEach" uuid="F0040004000000000000000000000000" type="4" id="4"/>
+		<field name="roleLabel" uuid="F0040005000000000000000000000000" type="10" limiting_length="40" id="5"/>
+		<field name="sortOrder" uuid="F0040006000000000000000000000000" type="4" id="6"/>
+		<primary_key field_name="ID" field_uuid="F0040001000000000000000000000000"/>
+	</table>
+	<table name="EventOrders" uuid="A0050000000000000000000000000000" id="5">
+		<field name="ID" uuid="F0050001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="occasionID" uuid="F0050002000000000000000000000000" type="4" id="2"/>
+		<field name="recipeID" uuid="F0050003000000000000000000000000" type="4" id="3"/>
+		<field name="arrangementQty" uuid="F0050004000000000000000000000000" type="4" id="4"/>
+		<field name="dueDate" uuid="F0050005000000000000000000000000" type="8" id="5"/>
+		<field name="orderStatus" uuid="F0050006000000000000000000000000" type="10" limiting_length="40" id="6"/>
+		<field name="orderNote" uuid="F0050007000000000000000000000000" type="14" id="7"/>
+		<primary_key field_name="ID" field_uuid="F0050001000000000000000000000000"/>
+	</table>
+	<table name="PrepSteps" uuid="A0060000000000000000000000000000" id="6">
+		<field name="ID" uuid="F0060001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="occasionID" uuid="F0060002000000000000000000000000" type="4" id="2"/>
+		<field name="stepLabel" uuid="F0060003000000000000000000000000" type="10" limiting_length="160" id="3"/>
+		<field name="isDone" uuid="F0060004000000000000000000000000" type="1" id="4"/>
+		<field name="sortOrder" uuid="F0060005000000000000000000000000" type="4" id="5"/>
+		<primary_key field_name="ID" field_uuid="F0060001000000000000000000000000"/>
+	</table>
+	<table name="AppMeta" uuid="A0070000000000000000000000000000" id="7">
+		<field name="ID" uuid="F0070001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="metaKey" uuid="F0070002000000000000000000000000" type="10" limiting_length="60" id="2"/>
+		<field name="metaText" uuid="F0070003000000000000000000000000" type="14" id="3"/>
+		<primary_key field_name="ID" field_uuid="F0070001000000000000000000000000"/>
+	</table>
+	<relation uuid="D0000000000000000000000000000001" name_Nto1="recipe" name_1toN="stemLines" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0040002000000000000000000000000" name="recipeID">
+				<table_ref uuid="A0040000000000000000000000000000" name="StemLines"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="ID">
+				<table_ref uuid="A0020000000000000000000000000000" name="FlowerRecipes"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000002" name_Nto1="stockItem" name_1toN="stemLines" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0040003000000000000000000000000" name="stockItemID">
+				<table_ref uuid="A0040000000000000000000000000000" name="StemLines"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0030001000000000000000000000000" name="ID">
+				<table_ref uuid="A0030000000000000000000000000000" name="StockItems"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000003" name_Nto1="occasion" name_1toN="orders" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0050002000000000000000000000000" name="occasionID">
+				<table_ref uuid="A0050000000000000000000000000000" name="EventOrders"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="ID">
+				<table_ref uuid="A0010000000000000000000000000000" name="Occasions"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000004" name_Nto1="recipe" name_1toN="orders" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0050003000000000000000000000000" name="recipeID">
+				<table_ref uuid="A0050000000000000000000000000000" name="EventOrders"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="ID">
+				<table_ref uuid="A0020000000000000000000000000000" name="FlowerRecipes"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000005" name_Nto1="occasion" name_1toN="prepSteps" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0060002000000000000000000000000" name="occasionID">
+				<table_ref uuid="A0060000000000000000000000000000" name="PrepSteps"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="ID">
+				<table_ref uuid="A0010000000000000000000000000000" name="Occasions"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="1">
+		<field_ref uuid="F0010001000000000000000000000000" name="ID">
+			<table_ref uuid="A0010000000000000000000000000000" name="Occasions"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0010002000000000000000000000000" type="1">
+		<field_ref uuid="F0010002000000000000000000000000" name="occasionName">
+			<table_ref uuid="A0010000000000000000000000000000" name="Occasions"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="1">
+		<field_ref uuid="F0020001000000000000000000000000" name="ID">
+			<table_ref uuid="A0020000000000000000000000000000" name="FlowerRecipes"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001000000000000000000000000" type="1">
+		<field_ref uuid="F0030001000000000000000000000000" name="ID">
+			<table_ref uuid="A0030000000000000000000000000000" name="StockItems"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030002000000000000000000000000" type="1">
+		<field_ref uuid="F0030002000000000000000000000000" name="itemName">
+			<table_ref uuid="A0030000000000000000000000000000" name="StockItems"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001000000000000000000000000" type="1">
+		<field_ref uuid="F0040001000000000000000000000000" name="ID">
+			<table_ref uuid="A0040000000000000000000000000000" name="StemLines"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0040002000000000000000000000000" type="1">
+		<field_ref uuid="F0040002000000000000000000000000" name="recipeID">
+			<table_ref uuid="A0040000000000000000000000000000" name="StemLines"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0040003000000000000000000000000" type="1">
+		<field_ref uuid="F0040003000000000000000000000000" name="stockItemID">
+			<table_ref uuid="A0040000000000000000000000000000" name="StemLines"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0050001000000000000000000000000" type="1">
+		<field_ref uuid="F0050001000000000000000000000000" name="ID">
+			<table_ref uuid="A0050000000000000000000000000000" name="EventOrders"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0050002000000000000000000000000" type="1">
+		<field_ref uuid="F0050002000000000000000000000000" name="occasionID">
+			<table_ref uuid="A0050000000000000000000000000000" name="EventOrders"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0050003000000000000000000000000" type="1">
+		<field_ref uuid="F0050003000000000000000000000000" name="recipeID">
+			<table_ref uuid="A0050000000000000000000000000000" name="EventOrders"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0060001000000000000000000000000" type="1">
+		<field_ref uuid="F0060001000000000000000000000000" name="ID">
+			<table_ref uuid="A0060000000000000000000000000000" name="PrepSteps"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0060002000000000000000000000000" type="1">
+		<field_ref uuid="F0060002000000000000000000000000" name="occasionID">
+			<table_ref uuid="A0060000000000000000000000000000" name="PrepSteps"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0070001000000000000000000000000" type="1">
+		<field_ref uuid="F0070001000000000000000000000000" name="ID">
+			<table_ref uuid="A0070000000000000000000000000000" name="AppMeta"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0070002000000000000000000000000" type="1">
+		<field_ref uuid="F0070002000000000000000000000000" name="metaKey">
+			<table_ref uuid="A0070000000000000000000000000000" name="AppMeta"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="true"/>
+	</base_extra>
+</base>

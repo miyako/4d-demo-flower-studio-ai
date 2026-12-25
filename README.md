@@ -1,3 +1,91 @@
+# Stemwise — Event Recipe Board
+
+> `4d-demo-flower-studio-ai` — a fully automated 4D back-office demo built from a business brief.
+
+A 4D back-office app for a florist: event order, reusable arrangement recipe, live stem ledger and a composition canvas drawn from the recipe.
+
+**Challenge commit:** `fd95fb11` (original application commit before this README was assembled)
+**Brief:** Flower studio: event recipe board
+**Built:** 2026-12-25 on macOS arm64 with 4D 21.3 LTS (build 100719)
+
+## Screenshots
+
+![Seeded 12-arrangement order showing the rose shortage.](docs/screenshots/01-launch-shortage.png)
+
+*Seeded 12-arrangement order showing the rose shortage.*
+![The order reduced to 10 arrangements; the shortage clears and persists after reopening.](docs/screenshots/02-order-ten-cleared.png)
+
+*The order reduced to 10 arrangements; the shortage clears and persists after reopening.*
+
+## Business brief
+
+## 6. Flower studio: event recipe board
+
+A florist assembles arrangements for events but cannot reconcile stems
+and deadlines. Build an event order, a reusable arrangement recipe and a
+preparation checklist. Consider a colorful composition canvas linked to
+ingredient quantities, not a decorative mood board alone.
+
+**Acceptance:** Order twelve arrangements needing three roses and two
+eucalyptus stems each; show demand of 36 and 24 respectively, flag a rose
+shortage against sample stock of 30, then reduce the order to ten and verify
+the shortage clears. Preserve the revised order after reopening.
+**Defer:** Supplier APIs, invoicing and route optimisation.
+**Learning focus:** Recipe multiplication and live shortage calculations.
+
+## How this project was created — fully automated, from brief to 4D app
+
+This application was produced in one autonomous run of the **`create-new-application-from-brief`** challenge. A human organizer selected the brief, fixed the isolated workspace, pinned the skillset commit, supplied the runtime, deadline, evidence destination and (optionally) an image-generation provider. From that point, the agent did the design, coding, schema, sample data, tutorial, validation and evidence without manual code edits.
+
+The run followed the challenge's own contract:
+
+1. **Preflight** — initialize Git, inspect the target 4D runtime, record the skillset commit and the supported 4D version.
+2. **Sketch and design** — summarize the operator and daily pain, sketch two interaction concepts, pick one, and define the smallest valuable end-to-end workflow.
+3. **Build** — create the 4D project (catalog, ORDA data layer, forms, startup method, methods, CSS/SVG), deterministic synthetic sample data, non-destructive startup seeding, and an in-app tutorial.
+4. **Validate** — run syntax diagnostics, schema/form checks, a real whole-project compile, and runtime acceptance/reopen tests. Each gate is recorded separately; static previews are labelled as previews.
+5. **Hand off** — commit source and trial notes, retain sanitized evidence outside the workspace, and report defects, untested paths and limitations honestly.
+
+### Agent and harness
+
+- **Model:** Particle-1 (`freepi/particle`), served by the FreePi provider. One autonomous agent session per brief.
+- **Agent harness:** DeepSeek Harness, FreePi Desktop profile (web GUI session).
+- **Independence:** the challenge agent was the sole designer and developer. No coding or design was delegated to other agents or models. The optional image-only endpoint was the only permitted external model use; **0 image-generation calls were made** — all artwork is original local SVG/form design.
+- **Run date:** 2026-12-25.
+- **Skillset:** `miyako/skills` at commit `449dad8f341018fc8cea612004401faccf2012d1` (branch `miyako-application-brief-skill`).
+
+### Skills referenced
+
+The run was governed by `create-new-application-from-brief` and routed implementation and validation through the canonical 4D skills named in its route table, including:
+
+`create-new-application-from-brief`, `4dproject`, `4dtools`, `4dcomponents`, `4dcatalog`, `4dorda`, `4dstartup`, `4dform`, `4dmethods`, `4dcss`, `polish-ui-pass`, `4dlang`, `4dlsp`, `4dcompile-errors`, `4dcli`, `4dlocalise`, `demo-sample-data`, `demo-data-distribution`, `demo-shareable-repo`.
+
+### Run statistics
+
+Measured from the harness session record for this brief (a single turn):
+
+| Metric | Value |
+|---|---|
+| Total tokens processed | 10,354,280 |
+| — uncached input tokens | 375,906 |
+| — cached input tokens (cache read) | 9,862,912 |
+| — output tokens | 115,462 |
+| Actual working time | 24m 46s (model 22m 46s + tools 2m 0s) |
+| Agent steps | 117 |
+| Agent turns | 1 |
+
+The **actual working time** is the agent's model time plus tool execution time from the harness statistics, not the elapsed wall-clock duration. Token counts include cached prompt reads that dominate long autonomous runs.
+
+### Validation at handoff
+
+- LSP check-syntax reported 0 diagnostics.
+- Whole-project compile success (an invalid real constant found by the compiler was fixed).
+- Acceptance, reopen and feature-coverage tests all PASS.
+- Two real GUI states captured (12-arrangement shortage and 10-arrangement cleared).
+
+The application documentation, launch instructions, tutorial, design notes and full validation evidence are preserved in this repository. The original project README follows below.
+
+---
+
 # Stemwise — event recipe board
 
 Stemwise is a single-window 4D back-office application for a florist who assembles
